@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: tradingview-telegram-alerts
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: 8319475991:AAFAHD3hDXaRL-3OcGjic6d5hh5TOE8sxRI
+        sync: false
+      - key: -1001786404926
+        sync: false
